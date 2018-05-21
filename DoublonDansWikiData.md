@@ -17,7 +17,7 @@ Liste des pages WikiData référencent le même monuments Mérimée:
 [Q2985915](http://www.wikidata.org/entity/Q2985915) [.w.](https://fr.wikipedia.org/wiki/Commanderie_de_Sainte-Eulalie-de-Cernon) - commanderie à Sainte-Eulalie-de-Cernon (Aveyron)   
 [Q2971560](http://www.wikidata.org/entity/Q2971560)  - château fort français   
 
-**PA66000019**:   
+**PA66000019**:    _part of/has part_   
 [Q3584658](http://www.wikidata.org/entity/Q3584658) [.w.](https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Vincent_de_La_Llagonne) - église française située à La Llagonne   
 [Q18004204](http://www.wikidata.org/entity/Q18004204)  - château fort à La Llagonne (Pyrénées-Orientales)   
 
